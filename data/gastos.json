@@ -1,6 +1,6 @@
 {
   "moneda": "MXN",
-  "actualizado": "2026-11-30",
+  "actualizado": "2026-12-07",
   "categorias": [
     {
       "id": "google-ads",
@@ -673,7 +673,7 @@
     {
       "id": "meta-desempleo-2026-09-06",
       "categoria": "meta-ads",
-      "importe": 420.80,
+      "importe": 420.8,
       "exacto": true,
       "fecha": "2026-09-06",
       "fuente": "Meta Ads – API Business Manager (consulta directa)",
@@ -761,7 +761,7 @@
     {
       "id": "meta-desempleo-2026-09-14",
       "categoria": "meta-ads",
-      "importe": 519.00,
+      "importe": 519.0,
       "exacto": true,
       "fecha": "2026-09-14",
       "fuente": "Meta Ads – API Business Manager (consulta directa)",
@@ -1046,7 +1046,7 @@
     {
       "id": "meta-desempleo-2026-09-29-sectoresfisicos",
       "categoria": "meta-ads",
-      "importe": 315.70,
+      "importe": 315.7,
       "exacto": true,
       "fecha": "2026-09-29",
       "fuente": "Meta Ads – API Business Manager (consulta directa)",
@@ -1085,7 +1085,7 @@
     {
       "id": "meta-desempleo-2026-09-30-radarsouthgate",
       "categoria": "meta-ads",
-      "importe": 201.70,
+      "importe": 201.7,
       "exacto": true,
       "fecha": "2026-09-30",
       "fuente": "Meta Ads – API Business Manager (consulta directa)",
@@ -1176,7 +1176,7 @@
     {
       "id": "meta-desempleo-2026-10-06-sectoresfisicos",
       "categoria": "meta-ads",
-      "importe": 424.10,
+      "importe": 424.1,
       "exacto": true,
       "fecha": "2026-10-06",
       "fuente": "Meta Ads – API Business Manager (consulta directa)",
@@ -1215,7 +1215,7 @@
     {
       "id": "meta-desempleo-2026-10-09-sectoresfisicos",
       "categoria": "meta-ads",
-      "importe": 488.20,
+      "importe": 488.2,
       "exacto": true,
       "fecha": "2026-10-09",
       "fuente": "Meta Ads – API Business Manager (consulta directa)",
@@ -1901,7 +1901,7 @@
     {
       "id": "meta-desempleo-2026-11-23-frontera",
       "categoria": "meta-ads",
-      "importe": 248.60,
+      "importe": 248.6,
       "exacto": true,
       "fecha": "2026-11-23",
       "fuente": "Meta Ads – API Business Manager (consulta directa)",
@@ -1927,7 +1927,7 @@
     {
       "id": "meta-desempleo-2026-11-24-frontera",
       "categoria": "meta-ads",
-      "importe": 191.20,
+      "importe": 191.2,
       "exacto": true,
       "fecha": "2026-11-24",
       "fuente": "Meta Ads – API Business Manager (consulta directa)",
@@ -1966,7 +1966,7 @@
     {
       "id": "meta-desempleo-2026-11-26-sectoresfisicos",
       "categoria": "meta-ads",
-      "importe": 360.10,
+      "importe": 360.1,
       "exacto": true,
       "fecha": "2026-11-26",
       "fuente": "Meta Ads – API Business Manager (consulta directa)",
@@ -2044,7 +2044,7 @@
     {
       "id": "meta-desempleo-2026-11-29-sectoresfisicos",
       "categoria": "meta-ads",
-      "importe": 415.25,
+      "importe": 416.16,
       "exacto": true,
       "fecha": "2026-11-29",
       "fuente": "Meta Ads – API Business Manager (consulta directa)",
@@ -2057,7 +2057,7 @@
     {
       "id": "meta-desempleo-2026-11-29-frontera",
       "categoria": "meta-ads",
-      "importe": 258.20,
+      "importe": 258.2,
       "exacto": true,
       "fecha": "2026-11-29",
       "fuente": "Meta Ads – API Business Manager (consulta directa)",
@@ -2079,7 +2079,7 @@
     {
       "id": "vps-2026-09-13",
       "categoria": "vps",
-      "importe": 339.40,
+      "importe": 339.4,
       "exacto": true,
       "fecha": "2026-09-13",
       "fuente": "Gasto operativo VPS / automatización reportado directamente",
@@ -2112,6 +2112,119 @@
       "fuente": "Google Ads – reportado directamente",
       "campana": "accidente de trabajo",
       "nota": "Cargo de $682 MXN."
+    },
+    {
+      "id": "meta-desempleo-2026-11-30-sectoresfisicos",
+      "categoria": "meta-ads",
+      "importe": 339.66,
+      "exacto": true,
+      "fecha": "2026-11-30",
+      "fuente": "Meta Ads – API Business Manager (consulta directa)",
+      "campana": "DC | Leads | Desempleo-TrabajoRepetitivo | CA-ES",
+      "conjunto": "Sectores físicos (formulario)",
+      "estadoCampana": "activa",
+      "leads": 3,
+      "nota": "Conjunto de anuncios: DC | Manual | CA-Todo | Es | 35-64 | Sectores-Fisicos."
+    },
+    {
+      "id": "meta-desempleo-2026-12-01-sectoresfisicos",
+      "categoria": "meta-ads",
+      "importe": 386.47,
+      "exacto": true,
+      "fecha": "2026-12-01",
+      "fuente": "Meta Ads – API Business Manager (consulta directa)",
+      "campana": "DC | Leads | Desempleo-TrabajoRepetitivo | CA-ES",
+      "conjunto": "Sectores físicos (formulario)",
+      "estadoCampana": "activa",
+      "leads": 5,
+      "nota": "Conjunto de anuncios: DC | Manual | CA-Todo | Es | 35-64 | Sectores-Fisicos."
+    },
+    {
+      "id": "meta-desempleo-2026-12-02-sectoresfisicos",
+      "categoria": "meta-ads",
+      "importe": 353.8,
+      "exacto": true,
+      "fecha": "2026-12-02",
+      "fuente": "Meta Ads – API Business Manager (consulta directa)",
+      "campana": "DC | Leads | Desempleo-TrabajoRepetitivo | CA-ES",
+      "conjunto": "Sectores físicos (formulario)",
+      "estadoCampana": "activa",
+      "leads": 2,
+      "nota": "Conjunto de anuncios: DC | Manual | CA-Todo | Es | 35-64 | Sectores-Fisicos."
+    },
+    {
+      "id": "meta-desempleo-2026-12-03-sectoresfisicos",
+      "categoria": "meta-ads",
+      "importe": 289.53,
+      "exacto": true,
+      "fecha": "2026-12-03",
+      "fuente": "Meta Ads – API Business Manager (consulta directa)",
+      "campana": "DC | Leads | Desempleo-TrabajoRepetitivo | CA-ES",
+      "conjunto": "Sectores físicos (formulario)",
+      "estadoCampana": "activa",
+      "leads": 3,
+      "nota": "Conjunto de anuncios: DC | Manual | CA-Todo | Es | 35-64 | Sectores-Fisicos."
+    },
+    {
+      "id": "meta-desempleo-2026-12-04-sectoresfisicos",
+      "categoria": "meta-ads",
+      "importe": 390.3,
+      "exacto": true,
+      "fecha": "2026-12-04",
+      "fuente": "Meta Ads – API Business Manager (consulta directa)",
+      "campana": "DC | Leads | Desempleo-TrabajoRepetitivo | CA-ES",
+      "conjunto": "Sectores físicos (formulario)",
+      "estadoCampana": "activa",
+      "leads": 2,
+      "nota": "Conjunto de anuncios: DC | Manual | CA-Todo | Es | 35-64 | Sectores-Fisicos."
+    },
+    {
+      "id": "meta-desempleo-2026-12-05-sectoresfisicos",
+      "categoria": "meta-ads",
+      "importe": 341.28,
+      "exacto": true,
+      "fecha": "2026-12-05",
+      "fuente": "Meta Ads – API Business Manager (consulta directa)",
+      "campana": "DC | Leads | Desempleo-TrabajoRepetitivo | CA-ES",
+      "conjunto": "Sectores físicos (formulario)",
+      "estadoCampana": "activa",
+      "leads": 5,
+      "nota": "Conjunto de anuncios: DC | Manual | CA-Todo | Es | 35-64 | Sectores-Fisicos."
+    },
+    {
+      "id": "meta-desempleo-2026-12-06-sectoresfisicos",
+      "categoria": "meta-ads",
+      "importe": 470.74,
+      "exacto": true,
+      "fecha": "2026-12-06",
+      "fuente": "Meta Ads – API Business Manager (consulta directa)",
+      "campana": "DC | Leads | Desempleo-TrabajoRepetitivo | CA-ES",
+      "conjunto": "Sectores físicos (formulario)",
+      "estadoCampana": "activa",
+      "leads": 9,
+      "nota": "Conjunto de anuncios: DC | Manual | CA-Todo | Es | 35-64 | Sectores-Fisicos."
+    },
+    {
+      "id": "meta-desempleo-2026-11-30-frontera",
+      "categoria": "meta-ads",
+      "importe": 41.27,
+      "exacto": true,
+      "fecha": "2026-11-30",
+      "fuente": "Meta Ads – API Business Manager (consulta directa)",
+      "campana": "DC | Leads | Desempleo-TrabajoRepetitivo | CA-ES",
+      "conjunto": "Frontera: cruzan a trabajar (formulario)",
+      "estadoCampana": "activa",
+      "leads": 0,
+      "nota": "Conjunto de anuncios: DC | Manual | CA-Frontera (San Diego Sur + Valle Imperial) | Es | 35-64 | Cruzan a trabajar. Se pausó este día; sin gasto después."
+    },
+    {
+      "id": "gemini-api-2026-12-05",
+      "categoria": "vps",
+      "importe": 100,
+      "exacto": true,
+      "fecha": "2026-12-05",
+      "fuente": "Gasto operativo VPS / automatización reportado directamente",
+      "nota": "Recarga de $100 MXN al saldo de la API key de Google Gemini (IA de los chatbots)."
     }
   ]
 }
