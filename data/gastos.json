@@ -1,6 +1,6 @@
 {
   "moneda": "MXN",
-  "actualizado": "2026-12-07",
+  "actualizado": "2026-12-14",
   "categorias": [
     {
       "id": "google-ads",
@@ -2225,6 +2225,136 @@
       "fecha": "2026-12-05",
       "fuente": "Gasto operativo VPS / automatización reportado directamente",
       "nota": "Recarga de $100 MXN al saldo de la API key de Google Gemini (IA de los chatbots)."
+    },
+    {
+      "id": "meta-desempleo-2026-12-07-sectoresfisicos",
+      "categoria": "meta-ads",
+      "importe": 310.02,
+      "exacto": true,
+      "fecha": "2026-12-07",
+      "fuente": "Meta Ads – API Business Manager (consulta directa)",
+      "campana": "DC | Leads | Desempleo-TrabajoRepetitivo | CA-ES",
+      "conjunto": "Sectores físicos (formulario)",
+      "estadoCampana": "activa",
+      "leads": 4,
+      "nota": "Conjunto de anuncios: DC | Manual | CA-Todo | Es | 35-64 | Sectores-Fisicos."
+    },
+    {
+      "id": "meta-desempleo-2026-12-08-sectoresfisicos",
+      "categoria": "meta-ads",
+      "importe": 365.06,
+      "exacto": true,
+      "fecha": "2026-12-08",
+      "fuente": "Meta Ads – API Business Manager (consulta directa)",
+      "campana": "DC | Leads | Desempleo-TrabajoRepetitivo | CA-ES",
+      "conjunto": "Sectores físicos (formulario)",
+      "estadoCampana": "activa",
+      "leads": 3,
+      "nota": "Conjunto de anuncios: DC | Manual | CA-Todo | Es | 35-64 | Sectores-Fisicos."
+    },
+    {
+      "id": "meta-desempleo-2026-12-09-sectoresfisicos",
+      "categoria": "meta-ads",
+      "importe": 101.34,
+      "exacto": true,
+      "fecha": "2026-12-09",
+      "fuente": "Meta Ads – API Business Manager (consulta directa)",
+      "campana": "DC | Leads | Desempleo-TrabajoRepetitivo | CA-ES",
+      "conjunto": "Sectores físicos (formulario)",
+      "estadoCampana": "activa",
+      "leads": 0,
+      "nota": "Conjunto de anuncios: DC | Manual | CA-Todo | Es | 35-64 | Sectores-Fisicos."
+    },
+    {
+      "id": "meta-desempleo-2026-12-10-fresno",
+      "categoria": "meta-ads",
+      "importe": 259.08,
+      "exacto": true,
+      "fecha": "2026-12-10",
+      "fuente": "Meta Ads – API Business Manager (consulta directa)",
+      "campana": "DC | Leads | Desempleo-TrabajoRepetitivo | CA-ES",
+      "conjunto": "Fresno: Foster Farms (formulario)",
+      "estadoCampana": "activa",
+      "leads": 3,
+      "nota": "Conjunto de anuncios: DC | Manual | Fresno-25mi | Es | 34-64 | FosterFarms."
+    },
+    {
+      "id": "meta-desempleo-2026-12-11-fresno",
+      "categoria": "meta-ads",
+      "importe": 358.38,
+      "exacto": true,
+      "fecha": "2026-12-11",
+      "fuente": "Meta Ads – API Business Manager (consulta directa)",
+      "campana": "DC | Leads | Desempleo-TrabajoRepetitivo | CA-ES",
+      "conjunto": "Fresno: Foster Farms (formulario)",
+      "estadoCampana": "activa",
+      "leads": 5,
+      "nota": "Conjunto de anuncios: DC | Manual | Fresno-25mi | Es | 34-64 | FosterFarms."
+    },
+    {
+      "id": "meta-desempleo-2026-12-12-fresno",
+      "categoria": "meta-ads",
+      "importe": 265.36,
+      "exacto": true,
+      "fecha": "2026-12-12",
+      "fuente": "Meta Ads – API Business Manager (consulta directa)",
+      "campana": "DC | Leads | Desempleo-TrabajoRepetitivo | CA-ES",
+      "conjunto": "Fresno: Foster Farms (formulario)",
+      "estadoCampana": "activa",
+      "leads": 1,
+      "nota": "Conjunto de anuncios: DC | Manual | Fresno-25mi | Es | 34-64 | FosterFarms."
+    },
+    {
+      "id": "meta-desempleo-2026-12-09-solofb",
+      "categoria": "meta-ads",
+      "importe": 128.21,
+      "exacto": true,
+      "fecha": "2026-12-09",
+      "fuente": "Meta Ads – API Business Manager (consulta directa)",
+      "campana": "DC | Leads | Desempleo-TrabajoRepetitivo | CA-ES",
+      "conjunto": "Solo Facebook 3pm-8am (formulario)",
+      "estadoCampana": "activa",
+      "leads": 0,
+      "nota": "Conjunto de anuncios: DC | Manual | CA-Todo | Es | 45-64 | Solo FB | 3pm-8am."
+    },
+    {
+      "id": "meta-desempleo-2026-12-10-solofb",
+      "categoria": "meta-ads",
+      "importe": 49.52,
+      "exacto": true,
+      "fecha": "2026-12-10",
+      "fuente": "Meta Ads – API Business Manager (consulta directa)",
+      "campana": "DC | Leads | Desempleo-TrabajoRepetitivo | CA-ES",
+      "conjunto": "Solo Facebook 3pm-8am (formulario)",
+      "estadoCampana": "activa",
+      "leads": 0,
+      "nota": "Conjunto de anuncios: DC | Manual | CA-Todo | Es | 45-64 | Solo FB | 3pm-8am."
+    },
+    {
+      "id": "meta-desempleo-2026-12-12-solofb",
+      "categoria": "meta-ads",
+      "importe": 571.28,
+      "exacto": true,
+      "fecha": "2026-12-12",
+      "fuente": "Meta Ads – API Business Manager (consulta directa)",
+      "campana": "DC | Leads | Desempleo-TrabajoRepetitivo | CA-ES",
+      "conjunto": "Solo Facebook 3pm-8am (formulario)",
+      "estadoCampana": "activa",
+      "leads": 0,
+      "nota": "Conjunto de anuncios: DC | Manual | CA-Todo | Es | 45-64 | Solo FB | 3pm-8am."
+    },
+    {
+      "id": "meta-desempleo-2026-12-13-solofb",
+      "categoria": "meta-ads",
+      "importe": 184.51,
+      "exacto": true,
+      "fecha": "2026-12-13",
+      "fuente": "Meta Ads – API Business Manager (consulta directa)",
+      "campana": "DC | Leads | Desempleo-TrabajoRepetitivo | CA-ES",
+      "conjunto": "Solo Facebook 3pm-8am (formulario)",
+      "estadoCampana": "activa",
+      "leads": 1,
+      "nota": "Conjunto de anuncios: DC | Manual | CA-Todo | Es | 45-64 | Solo FB | 3pm-8am."
     }
   ]
 }
