@@ -2355,6 +2355,24 @@
       "estadoCampana": "activa",
       "leads": 1,
       "nota": "Conjunto de anuncios: DC | Manual | CA-Todo | Es | 45-64 | Solo FB | 3pm-8am."
+    },
+    {
+      "id": "vps-2026-12-11",
+      "categoria": "vps",
+      "importe": 398.44,
+      "exacto": true,
+      "fecha": "2026-12-11",
+      "fuente": "Gasto operativo VPS / automatización reportado directamente",
+      "nota": "Cargo original de 20 USD, convertido a MXN con el tipo de cambio FIX Banxico del 11 dic 2026 (19.9222 MXN por dólar)."
+    },
+    {
+      "id": "google-estudiantes-2026-12-07",
+      "categoria": "vps",
+      "importe": 169,
+      "exacto": true,
+      "fecha": "2026-12-07",
+      "fuente": "Gasto operativo VPS / automatización reportado directamente",
+      "nota": "Pago de $169 MXN por los créditos de la suscripción de Google (Gmail) para estudiantes."
     }
   ]
 }
